@@ -1,0 +1,15 @@
+identity:
+  name: get_account_usage
+  author: opendata-best
+  label:
+    en_US: Account balance and usage
+    zh_Hans: 账户余额与用量
+description:
+  human:
+    en_US: Wallet balance, amount held for running jobs and rows delivered in the last 24 hours. Free.
+    zh_Hans: 钱包余额、运行中任务的冻结金额以及近 24 小时交付行数。免费。
+  llm: Get the OpenData Best wallet balance, the amount currently held for running jobs and the rows delivered in the last 24 hours. Amounts are in USD micro-units (1,000,000 = 1 USD). Free.
+parameters: []
+extra:
+  python:
+    source: tools/get_account_usage.py

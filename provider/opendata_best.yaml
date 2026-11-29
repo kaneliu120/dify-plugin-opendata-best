@@ -1,0 +1,36 @@
+identity:
+  author: opendata-best
+  name: opendata_best
+  label:
+    en_US: OpenData Best
+    zh_Hans: OpenData Best
+  description:
+    en_US: Structured public web data from 114 sources (e-commerce, travel, jobs, real estate, local business, events, food delivery), one row per entity, billed per delivered row.
+    zh_Hans: 来自 114 个数据源的结构化公开网页数据（电商、旅行、招聘、房产、本地商家、活动、外卖），每行一个实体，按交付行数计费。
+  icon: icon.png
+  tags:
+    - search
+    - business
+credentials_for_provider:
+  api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: OpenData Best API key
+      zh_Hans: OpenData Best API 密钥
+    placeholder:
+      en_US: odk_...
+      zh_Hans: odk_...
+    help:
+      en_US: Create an account at shop.opendata.best, then generate an API key (odk_...). New accounts include a small free trial credit.
+      zh_Hans: 在 shop.opendata.best 注册并生成 API 密钥（odk_...），新账户附带少量免费试用额度。
+    url: https://shop.opendata.best
+tools:
+  - tools/search_sources.yaml
+  - tools/describe_source.yaml
+  - tools/run_extraction.yaml
+  - tools/get_job_results.yaml
+  - tools/get_account_usage.yaml
+extra:
+  python:
+    source: provider/opendata_best.py

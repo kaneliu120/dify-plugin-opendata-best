@@ -1,0 +1,39 @@
+identity:
+  name: get_job_results
+  author: opendata-best
+  label:
+    en_US: Get job results
+    zh_Hans: 读取任务结果
+description:
+  human:
+    en_US: Read more rows of a job started with Run data extraction. Re-reading rows you already received is free.
+    zh_Hans: 读取“执行数据提取”所启动任务的更多数据行，重复读取已交付的行不收费。
+  llm: Read the next rows of a job started by run_extraction when it returned done=false or status=running. Pass the jobId and the nextOffset from the previous result. Only rows never delivered before are billed.
+parameters:
+  - name: job_id
+    type: string
+    required: true
+    label:
+      en_US: Job ID
+      zh_Hans: 任务 ID
+    human_description:
+      en_US: The jobId returned by Run data extraction.
+      zh_Hans: “执行数据提取”返回的 jobId。
+    llm_description: The jobId returned by run_extraction.
+    form: llm
+  - name: offset
+    type: number
+    required: false
+    default: 0
+    min: 0
+    label:
+      en_US: Offset
+      zh_Hans: 偏移量
+    human_description:
+      en_US: Row offset to read from (the nextOffset of the previous result).
+      zh_Hans: 读取起始行（上一次结果中的 nextOffset）。
+    llm_description: Row offset to read from, normally the nextOffset of the previous result.
+    form: llm
+extra:
+  python:
+    source: tools/get_job_results.py

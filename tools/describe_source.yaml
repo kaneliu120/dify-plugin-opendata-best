@@ -1,0 +1,26 @@
+identity:
+  name: describe_source
+  author: opendata-best
+  label:
+    en_US: Describe a data source
+    zh_Hans: 查看数据源详情
+description:
+  human:
+    en_US: Full detail for one source - every endpoint with its input schema, an example call, the price per row and the maximum rows per call. Free.
+    zh_Hans: 返回单个数据源的完整信息：各端点的输入参数、示例调用、每行价格与单次行数上限。免费。
+  llm: Get the full detail of one OpenData Best source by its site slug (from search_sources), including every endpoint's input schema and an example call. Always call this before run_extraction so the arguments match the endpoint schema. Free.
+parameters:
+  - name: site
+    type: string
+    required: true
+    label:
+      en_US: Site slug
+      zh_Hans: 站点标识
+    human_description:
+      en_US: Site slug from Search data sources, for example amazon-com or booking-com.
+      zh_Hans: 来自“检索数据源”的站点标识，例如 amazon-com、booking-com。
+    llm_description: Site slug returned by search_sources, for example amazon-com, booking-com or indeed-com.
+    form: llm
+extra:
+  python:
+    source: tools/describe_source.py

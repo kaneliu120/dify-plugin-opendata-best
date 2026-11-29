@@ -1,0 +1,62 @@
+identity:
+  name: run_extraction
+  author: opendata-best
+  label:
+    en_US: Run data extraction
+    zh_Hans: 执行数据提取
+description:
+  human:
+    en_US: Collect structured rows from one endpoint of one source. Each delivered row is billed from your OpenData Best wallet; zero rows, failures and timeouts are never charged.
+    zh_Hans: 从某个数据源的某个端点获取结构化数据行。按交付行数从 OpenData Best 钱包扣费；零行、失败和超时均不收费。
+  llm: Run a collection job on one endpoint of one OpenData Best source and return the rows (one row per product, listing, job, hotel, business or review). Call describe_source first and pass arguments that match the endpoint input schema. Start with a small max_results (5 to 10) and ask the user before larger jobs. Rows are billed per delivered row; zero rows, failures and timeouts are free. If the result has done=false, call get_job_results with the jobId and nextOffset to read the remaining rows.
+parameters:
+  - name: site
+    type: string
+    required: true
+    label:
+      en_US: Site slug
+      zh_Hans: 站点标识
+    human_description:
+      en_US: Site slug, for example amazon-com.
+      zh_Hans: 站点标识，例如 amazon-com。
+    llm_description: Site slug from search_sources, for example amazon-com.
+    form: llm
+  - name: endpoint
+    type: string
+    required: true
+    label:
+      en_US: Endpoint
+      zh_Hans: 端点
+    human_description:
+      en_US: Endpoint name from Describe a data source, for example search.
+      zh_Hans: 端点名称，例如 search。
+    llm_description: Endpoint name from describe_source, for example search or products.
+    form: llm
+  - name: arguments
+    type: string
+    required: true
+    label:
+      en_US: Arguments (JSON)
+      zh_Hans: 参数（JSON）
+    human_description:
+      en_US: Endpoint arguments as a JSON object, for example {"query":"coffee grinder","market":"US"}.
+      zh_Hans: 以 JSON 对象填写端点参数，例如 {"query":"coffee grinder","market":"US"}。
+    llm_description: The endpoint arguments as a JSON object string that matches the input schema from describe_source, for example {"query":"coffee grinder","market":"US"}.
+    form: llm
+  - name: max_results
+    type: number
+    required: false
+    default: 5
+    min: 1
+    max: 200
+    label:
+      en_US: Max rows
+      zh_Hans: 最大行数
+    human_description:
+      en_US: Row cap for this call. Every delivered row is billed.
+      zh_Hans: 本次调用的行数上限，每个交付的行都会计费。
+    llm_description: Maximum rows to deliver and bill for this call. Start with 5 to 10.
+    form: llm
+extra:
+  python:
+    source: tools/run_extraction.py
