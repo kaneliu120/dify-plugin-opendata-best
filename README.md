@@ -1,5 +1,7 @@
 # OpenData Best for Dify
 
+[![GitHub Wiki](https://img.shields.io/badge/docs-GitHub%20Wiki-0969da)](https://github.com/kaneliu120/dify-plugin-opendata-best/wiki) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/kaneliu120/dify-plugin-opendata-best)
+
 Structured public web data for Dify agents, chatflows and workflows.
 
 OpenData Best turns 114 public web data sources into one consistent API: e-commerce marketplaces
