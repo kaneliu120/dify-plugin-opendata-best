@@ -39,9 +39,9 @@ parameters:
       en_US: Arguments (JSON)
       zh_Hans: 参数（JSON）
     human_description:
-      en_US: Endpoint arguments as a JSON object, for example {"query":"coffee grinder","market":"US"}.
-      zh_Hans: 以 JSON 对象填写端点参数，例如 {"query":"coffee grinder","market":"US"}。
-    llm_description: The endpoint arguments as a JSON object string that matches the input schema from describe_source, for example {"query":"coffee grinder","market":"US"}.
+      en_US: Endpoint arguments as a JSON object, for example {"keywords":["coffee grinder"],"market":"US"}.
+      zh_Hans: 以 JSON 对象填写端点参数，例如 {"keywords":["coffee grinder"],"market":"US"}。
+    llm_description: The endpoint arguments as a JSON object string that matches the input schema from describe_source, for example {"keywords":["coffee grinder"],"market":"US"}.
     form: llm
   - name: max_results
     type: number

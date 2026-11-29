@@ -59,7 +59,7 @@ Use **Run data extraction** as a tool node:
 |---|---|
 | Site slug | `amazon-com` |
 | Endpoint | `search` |
-| Arguments (JSON) | `{"query": "coffee grinder", "market": "US"}` |
+| Arguments (JSON) | `{"keywords": ["coffee grinder"], "market": "US"}` |
 | Max rows | `5` |
 
 The node returns a JSON output (`rows`, `rowCount`, `jobId`, `status`, `done`, `nextOffset`, `meta`)
