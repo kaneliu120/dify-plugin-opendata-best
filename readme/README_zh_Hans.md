@@ -2,7 +2,7 @@
 
 为 Dify 智能体、Chatflow 和工作流提供结构化的公开网页数据。
 
-OpenData Best 把 114 个公开网页数据源统一成一个 API：电商平台（Amazon、Walmart、eBay、Etsy、Shopee、Mercado Libre 等）、旅行与酒店（Booking.com、Agoda、Airbnb、Expedia）、招聘网站（Indeed、Glassdoor、Seek）、房产门户（Zillow、Rightmove、Idealista）、本地商家目录（Google Maps、Yelp、Kompass、ThomasNet）、活动票务与外卖平台。每行就是一个实体：一个商品、一条房源、一个职位、一家酒店或一家商家。
+OpenData Best 把 181 个公开网页数据源（321 个接口，2026 年 12 月的数字，实时清单见 https://ai.opendata.best/packs）统一成一个 API：电商平台（Amazon、Walmart、eBay、Etsy、Shopee、Mercado Libre 等）、旅行与酒店（Booking.com、Agoda、Airbnb、Expedia）、招聘网站（Indeed、Glassdoor、Seek）、房产门户（Zillow、Rightmove、Idealista）、本地商家目录（Google Maps、Yelp、Kompass、ThomasNet）、活动票务与外卖平台。每行就是一个实体：一个商品、一条房源、一个职位、一家酒店或一家商家。
 
 - 源码：https://github.com/kaneliu120/dify-plugin-opendata-best
 - 服务：https://shop.opendata.best
