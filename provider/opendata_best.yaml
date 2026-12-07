@@ -22,7 +22,7 @@ credentials_for_provider:
       en_US: odk_...
       zh_Hans: odk_...
     help:
-      en_US: Create an account at shop.opendata.best, then generate an API key (odk_...). New accounts include a small free trial credit.
+      en_US: Create an account at shop.opendata.best, then generate an API key (odk_...). New accounts can claim a US$1 free credit once on the Balance page (shop.opendata.best/pages/account/balance).
       zh_Hans: 在 shop.opendata.best 注册并生成 API 密钥（odk_...），新账户附带少量免费试用额度。
     url: https://shop.opendata.best
 tools:

@@ -25,12 +25,12 @@ delivery. Every row is one entity: one product, one listing, one job posting, on
 | Describe a data source (`describe_source`) | Endpoints, input schema, example call, price per row, row limits. | Free |
 | Run data extraction (`run_extraction`) | Collect rows from one endpoint of one source. | Per delivered row |
 | Get job results (`get_job_results`) | Read the remaining rows of a long job. Re-reading is free. | Per new row |
-| Account balance and usage (`get_account_usage`) | Wallet balance, held amount, rows in the last 24 h. | Free |
+| Account balance and usage (`get_account_usage`) | OpenData balance, held amount, rows in the last 24 h. | Free |
 
 ## Setup
 
 1. Create an account at [shop.opendata.best](https://shop.opendata.best) and generate an API key
-   (it starts with `odk_`). New accounts include a small free trial credit.
+   (it starts with `odk_`). New accounts can claim a US$1 free credit once on the [Balance page](https://shop.opendata.best/pages/account/balance) (verified email needed).
 2. In Dify, open **Plugins**, install **OpenData Best** (from the Marketplace, from this GitHub
    repository, or by uploading the `.difypkg` file from the
    [latest release](https://github.com/kaneliu120/dify-plugin-opendata-best/releases/latest)).
@@ -73,7 +73,7 @@ connect a **Get job results** node with the `jobId` and `nextOffset`.
 
 ## Pricing
 
-Usage-based: each delivered row is charged from your prepaid OpenData Best wallet (default
+Usage-based: each delivered row is charged from your prepaid OpenData balance (default
 US$0.005 per row; each source shows its own price in `describe_source`). Zero-row results, input
 errors, source failures and timeouts are never charged. The plugin itself is free and open source
 (MIT).

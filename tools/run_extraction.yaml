@@ -6,8 +6,8 @@ identity:
     zh_Hans: 执行数据提取
 description:
   human:
-    en_US: Collect structured rows from one endpoint of one source. Each delivered row is billed from your OpenData Best wallet; zero rows, failures and timeouts are never charged.
-    zh_Hans: 从某个数据源的某个端点获取结构化数据行。按交付行数从 OpenData Best 钱包扣费；零行、失败和超时均不收费。
+    en_US: Collect structured rows from one endpoint of one source. Each delivered row is billed from your OpenData balance; zero rows, failures and timeouts are never charged.
+    zh_Hans: 从某个数据源的某个端点获取结构化数据行。按交付行数从 OpenData 余额扣费；零行、失败和超时均不收费。
   llm: Run a collection job on one endpoint of one OpenData Best source and return the rows (one row per product, listing, job, hotel, business or review). Call describe_source first and pass arguments that match the endpoint input schema. Start with a small max_results (5 to 10) and ask the user before larger jobs. Rows are billed per delivered row; zero rows, failures and timeouts are free. If the result has done=false, call get_job_results with the jobId and nextOffset to read the remaining rows.
 parameters:
   - name: site

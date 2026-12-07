@@ -16,7 +16,7 @@ OpenData Best 把公开网页数据源（实时清单见 https://ai.opendata.bes
 | 查看数据源详情 `describe_source` | 端点、输入参数、示例、每行价格、行数上限 | 免费 |
 | 执行数据提取 `run_extraction` | 从一个数据源端点获取数据行 | 按交付行计费 |
 | 读取任务结果 `get_job_results` | 读取长任务剩余的行，重复读取免费 | 按新行计费 |
-| 账户余额与用量 `get_account_usage` | 钱包余额、冻结金额、近 24 小时行数 | 免费 |
+| 账户余额与用量 `get_account_usage` | OpenData 余额、冻结金额、近 24 小时行数 | 免费 |
 
 ## 配置
 
@@ -28,7 +28,7 @@ OpenData Best 把公开网页数据源（实时清单见 https://ai.opendata.bes
 
 ## 计费
 
-按用量计费：每个交付的行从预付钱包扣费（默认每行 0.005 美元，各数据源价格见 `describe_source`）。零行、参数错误、数据源失败和超时均不收费。插件本身免费开源（MIT）。
+按用量计费：每个交付的行从预付的 OpenData 余额扣费（默认每行 0.005 美元，各数据源价格见 `describe_source`）。零行、参数错误、数据源失败和超时均不收费。插件本身免费开源（MIT）。
 
 ## 数据政策
 
