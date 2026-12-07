@@ -1,4 +1,4 @@
-version: 0.1.0
+version: 0.1.1
 type: plugin
 author: opendata-best
 name: opendata_best
@@ -6,8 +6,8 @@ label:
   en_US: OpenData Best
   zh_Hans: OpenData Best
 description:
-  en_US: Structured public web data for Dify apps. Search 114 sources (e-commerce, travel, jobs, real estate, local business, events, food delivery) and get one row per product, listing, job or business, billed per delivered row.
-  zh_Hans: 为 Dify 应用提供结构化的公开网页数据。可检索 114 个数据源（电商、旅行、招聘、房产、本地商家、活动、外卖），每行一个商品、房源、职位或商家，按交付行数计费。
+  en_US: Structured public web data for Dify apps. Search 180+ sources (e-commerce, travel, jobs, real estate, local business, events, food delivery) and get one row per product, listing, job or business, billed per delivered row.
+  zh_Hans: 为 Dify 应用提供结构化的公开网页数据。可检索 180+ 个数据源（电商、旅行、招聘、房产、本地商家、活动、外卖），每行一个商品、房源、职位或商家，按交付行数计费。
 icon: icon.png
 resource:
   memory: 268435456
@@ -16,7 +16,7 @@ plugins:
   tools:
     - provider/opendata_best.yaml
 meta:
-  version: 0.1.0
+  version: 0.1.1
   arch:
     - amd64
     - arm64

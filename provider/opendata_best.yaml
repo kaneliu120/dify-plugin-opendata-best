@@ -5,8 +5,8 @@ identity:
     en_US: OpenData Best
     zh_Hans: OpenData Best
   description:
-    en_US: Structured public web data from 114 sources (e-commerce, travel, jobs, real estate, local business, events, food delivery), one row per entity, billed per delivered row.
-    zh_Hans: 来自 114 个数据源的结构化公开网页数据（电商、旅行、招聘、房产、本地商家、活动、外卖），每行一个实体，按交付行数计费。
+    en_US: Structured public web data from 180+ sources (e-commerce, travel, jobs, real estate, local business, events, food delivery), one row per entity, billed per delivered row.
+    zh_Hans: 来自 180+ 个数据源的结构化公开网页数据（电商、旅行、招聘、房产、本地商家、活动、外卖），每行一个实体，按交付行数计费。
   icon: icon.png
   tags:
     - search

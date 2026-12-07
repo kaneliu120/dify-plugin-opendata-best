@@ -6,8 +6,8 @@
 
 Structured public web data for Dify agents, chatflows and workflows.
 
-OpenData Best turns 181 public web data sources (321 endpoints in December 2026; the live list is at
-https://ai.opendata.best/packs) into one consistent API: e-commerce marketplaces
+OpenData Best turns public web data sources (live list: https://ai.opendata.best/packs)
+into one consistent API: e-commerce marketplaces
 (Amazon, Walmart, eBay, Etsy, Shopee, Mercado Libre and more), travel and hotels (Booking.com, Agoda,
 Airbnb, Expedia), job boards (Indeed, Glassdoor, Seek), real-estate portals (Zillow, Rightmove,
 Idealista), local business directories (Google Maps, Yelp, Kompass, ThomasNet), events and food
