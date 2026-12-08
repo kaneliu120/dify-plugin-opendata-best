@@ -31,7 +31,7 @@ delivery. Every row is one entity: one product, one listing, one job posting, on
 
 1. Create an account at [shop.opendata.best](https://shop.opendata.best) and generate an API key
    (it starts with `odk_`). New accounts can claim a US$1 free credit once on the [Balance page](https://shop.opendata.best/pages/account/balance) (verified email needed).
-2. In Dify, open **Plugins**, install **OpenData Best** (from the Marketplace, from this GitHub
+2. In Dify, open **Plugins**, install **OpenData Shop** (from the Marketplace, from this GitHub
    repository, or by uploading the `.difypkg` file from the
    [latest release](https://github.com/kaneliu120/dify-plugin-opendata-best/releases/latest)).
 3. Open the plugin, click **Authorize** and paste the API key. The key is checked with the free

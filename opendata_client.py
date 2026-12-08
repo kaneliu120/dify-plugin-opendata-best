@@ -1,4 +1,4 @@
-"""Minimal client for the OpenData Best MCP endpoint (JSON-RPC over Streamable HTTP)."""
+"""Minimal client for the OpenData Shop MCP endpoint (JSON-RPC over Streamable HTTP)."""
 
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ CONNECT_TIMEOUT = 10
 READ_TIMEOUT = 240
 
 # Shown to users only; the plugin never calls this host.
-SIGNUP_HINT = "your OpenData Best account (API keys page)"
+SIGNUP_HINT = "your OpenData Shop account (API keys page)"
 
 
 class OpenDataError(Exception):
@@ -58,14 +58,14 @@ def _parse_body(resp: requests.Response) -> dict[str, Any]:
             if isinstance(msg, dict) and ("result" in msg or "error" in msg):
                 last = msg
         if last is None:
-            raise OpenDataError("The OpenData Best server returned an empty event stream.", "bad_response", retryable=True)
+            raise OpenDataError("The OpenData Shop server returned an empty event stream.", "bad_response", retryable=True)
         return last
     try:
         msg = resp.json()
     except ValueError as exc:
-        raise OpenDataError("The OpenData Best server returned a response that is not JSON.", "bad_response", retryable=True) from exc
+        raise OpenDataError("The OpenData Shop server returned a response that is not JSON.", "bad_response", retryable=True) from exc
     if not isinstance(msg, dict):
-        raise OpenDataError("The OpenData Best server returned an unexpected response.", "bad_response", retryable=True)
+        raise OpenDataError("The OpenData Shop server returned an unexpected response.", "bad_response", retryable=True)
     return msg
 
 
@@ -93,7 +93,7 @@ class OpenDataClient:
     ) -> None:
         api_key = (api_key or "").strip()
         if not api_key:
-            raise OpenDataError(f"An OpenData Best API key is required. Create one in {SIGNUP_HINT}.", "authentication_required")
+            raise OpenDataError(f"An OpenData Shop API key is required. Create one in {SIGNUP_HINT}.", "authentication_required")
         self._api_key = api_key
         self._url = base_url.rstrip("/") + MCP_PATH
         self._session = session or requests.Session()
@@ -122,19 +122,19 @@ class OpenDataClient:
                 allow_redirects=False,
             )
         except requests.Timeout as exc:
-            raise OpenDataError("The request to OpenData Best timed out. Nothing was charged; retry later.", "timeout", retryable=True) from exc
+            raise OpenDataError("The request to OpenData Shop timed out. Nothing was charged; retry later.", "timeout", retryable=True) from exc
         except requests.RequestException as exc:
-            raise OpenDataError(f"Could not reach OpenData Best: {exc.__class__.__name__}.", "network_error", retryable=True) from exc
+            raise OpenDataError(f"Could not reach OpenData Shop: {exc.__class__.__name__}.", "network_error", retryable=True) from exc
 
         if resp.status_code in (401, 403):
             raise OpenDataError(
-                f"OpenData Best rejected the API key (HTTP {resp.status_code}). Check the key or create a new one in {SIGNUP_HINT}.",
+                f"OpenData Shop rejected the API key (HTTP {resp.status_code}). Check the key or create a new one in {SIGNUP_HINT}.",
                 "authentication_required",
             )
         if resp.status_code == 429:
-            raise OpenDataError("OpenData Best rate limit reached. Wait a moment and retry.", "rate_limited", retryable=True)
+            raise OpenDataError("OpenData Shop rate limit reached. Wait a moment and retry.", "rate_limited", retryable=True)
         if resp.status_code >= 400:
-            raise OpenDataError(f"OpenData Best returned HTTP {resp.status_code}.", "http_error", retryable=resp.status_code >= 500)
+            raise OpenDataError(f"OpenData Shop returned HTTP {resp.status_code}.", "http_error", retryable=resp.status_code >= 500)
 
         msg = _parse_body(resp)
         if "error" in msg:

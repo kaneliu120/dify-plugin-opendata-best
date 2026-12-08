@@ -8,7 +8,7 @@ description:
   human:
     en_US: Full detail for one source - every endpoint with its input schema, an example call, the price per row and the maximum rows per call. Free.
     zh_Hans: 返回单个数据源的完整信息：各端点的输入参数、示例调用、每行价格与单次行数上限。免费。
-  llm: Get the full detail of one OpenData Best source by its site slug (from search_sources), including every endpoint's input schema and an example call. Always call this before run_extraction so the arguments match the endpoint schema. Free.
+  llm: Get the full detail of one OpenData Shop source by its site slug (from search_sources), including every endpoint's input schema and an example call. Always call this before run_extraction so the arguments match the endpoint schema. Free.
 parameters:
   - name: site
     type: string

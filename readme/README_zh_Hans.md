@@ -21,7 +21,7 @@ OpenData Shop 把公开网页数据源（实时清单见 https://ai.opendata.bes
 ## 配置
 
 1. 在 [shop.opendata.best](https://shop.opendata.best) 注册并生成 API 密钥（以 `odk_` 开头），新账户附带少量免费试用额度。
-2. 在 Dify 的「插件」页面安装 OpenData Best（来自 Marketplace、本 GitHub 仓库，或上传 [最新 Release](https://github.com/kaneliu120/dify-plugin-opendata-best/releases/latest) 中的 `.difypkg`）。
+2. 在 Dify 的「插件」页面安装 OpenData Shop（来自 Marketplace、本 GitHub 仓库，或上传 [最新 Release](https://github.com/kaneliu120/dify-plugin-opendata-best/releases/latest) 中的 `.difypkg`）。
 3. 打开插件，点击「授权」，填入 API 密钥。校验使用免费的 `get_account_usage`，不会产生费用。
 
 插件只访问一个固定 HTTPS 端点 `https://ai.opendata.best/mcp`，自托管 Dify 需要允许访问 `ai.opendata.best`。

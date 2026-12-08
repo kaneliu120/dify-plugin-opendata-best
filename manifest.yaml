@@ -3,8 +3,8 @@ type: plugin
 author: opendata-best
 name: opendata_best
 label:
-  en_US: OpenData Best
-  zh_Hans: OpenData Best
+  en_US: OpenData Shop
+  zh_Hans: OpenData Shop
 description:
   en_US: Structured public web data for Dify apps. Search 180+ sources (e-commerce, travel, jobs, real estate, local business, events, food delivery) and get one row per product, listing, job or business, billed per delivered row.
   zh_Hans: 为 Dify 应用提供结构化的公开网页数据。可检索 180+ 个数据源（电商、旅行、招聘、房产、本地商家、活动、外卖），每行一个商品、房源、职位或商家，按交付行数计费。

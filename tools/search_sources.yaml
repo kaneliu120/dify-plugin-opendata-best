@@ -6,9 +6,9 @@ identity:
     zh_Hans: 检索数据源
 description:
   human:
-    en_US: Search the OpenData Best catalog by site or category word (for example amazon, hotels, jobs, maps). Returns matching sources with their endpoints, price per row and row limits. Free.
-    zh_Hans: 按站点或类别关键词（如 amazon、hotels、jobs、maps）检索 OpenData Best 数据源目录，返回端点、每行价格与行数上限。免费。
-  llm: Search the OpenData Best catalog of public web data sources. Use a site or category word such as amazon, walmart, hotels, airbnb, jobs, indeed, real estate, zillow, maps, yelp, events or food, not the thing the user wants (search "maps" rather than "dentists"). An empty query lists every source. Returns site slugs, endpoint names, price per row in USD micro-units (1,000,000 = 1 USD) and the maximum rows per call. Free.
+    en_US: Search the OpenData Shop catalog by site or category word (for example amazon, hotels, jobs, maps). Returns matching sources with their endpoints, price per row and row limits. Free.
+    zh_Hans: 按站点或类别关键词（如 amazon、hotels、jobs、maps）检索 OpenData Shop 数据源目录，返回端点、每行价格与行数上限。免费。
+  llm: Search the OpenData Shop catalog of public web data sources. Use a site or category word such as amazon, walmart, hotels, airbnb, jobs, indeed, real estate, zillow, maps, yelp, events or food, not the thing the user wants (search "maps" rather than "dentists"). An empty query lists every source. Returns site slugs, endpoint names, price per row in USD micro-units (1,000,000 = 1 USD) and the maximum rows per call. Free.
 parameters:
   - name: query
     type: string
