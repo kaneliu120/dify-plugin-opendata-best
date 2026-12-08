@@ -16,3 +16,7 @@ dist/
 *.difypkg
 .idea/
 .vscode/
+.devin/
+docs/
+.gitignore
+.difyignore
