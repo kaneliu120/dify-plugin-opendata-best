@@ -1,4 +1,4 @@
-# OpenData Best for Dify
+# OpenData Shop for Dify
 
 [![GitHub Wiki](https://img.shields.io/badge/docs-GitHub%20Wiki-0969da)](https://github.com/kaneliu120/dify-plugin-opendata-best/wiki) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/kaneliu120/dify-plugin-opendata-best)
 
@@ -6,7 +6,7 @@
 
 Structured public web data for Dify agents, chatflows and workflows.
 
-OpenData Best turns public web data sources (live list: https://ai.opendata.best/packs)
+OpenData Shop turns public web data sources (live list: https://ai.opendata.best/packs)
 into one consistent API: e-commerce marketplaces
 (Amazon, Walmart, eBay, Etsy, Shopee, Mercado Libre and more), travel and hotels (Booking.com, Agoda,
 Airbnb, Expedia), job boards (Indeed, Glassdoor, Seek), real-estate portals (Zillow, Rightmove,
@@ -80,7 +80,7 @@ errors, source failures and timeouts are never charged. The plugin itself is fre
 
 ## Data policy
 
-OpenData Best provides access to publicly available data from websites, collected in compliance
+OpenData Shop provides access to publicly available data from websites, collected in compliance
 with applicable laws, robots.txt directives and website terms of service. It does not bypass access
 controls, CAPTCHAs or authentication systems. See
 [Data Collection Compliance](https://kaneliu120.github.io/opendata-best-docs/compliance/) and

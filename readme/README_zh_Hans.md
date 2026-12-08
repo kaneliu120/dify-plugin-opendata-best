@@ -1,8 +1,8 @@
-# OpenData Best Dify 插件
+# OpenData Shop Dify 插件
 
 为 Dify 智能体、Chatflow 和工作流提供结构化的公开网页数据。
 
-OpenData Best 把公开网页数据源（实时清单见 https://ai.opendata.best/packs）统一成一个 API：电商平台（Amazon、Walmart、eBay、Etsy、Shopee、Mercado Libre 等）、旅行与酒店（Booking.com、Agoda、Airbnb、Expedia）、招聘网站（Indeed、Glassdoor、Seek）、房产门户（Zillow、Rightmove、Idealista）、本地商家目录（Google Maps、Yelp、Kompass、ThomasNet）、活动票务与外卖平台。每行就是一个实体：一个商品、一条房源、一个职位、一家酒店或一家商家。
+OpenData Shop 把公开网页数据源（实时清单见 https://ai.opendata.best/packs）统一成一个 API：电商平台（Amazon、Walmart、eBay、Etsy、Shopee、Mercado Libre 等）、旅行与酒店（Booking.com、Agoda、Airbnb、Expedia）、招聘网站（Indeed、Glassdoor、Seek）、房产门户（Zillow、Rightmove、Idealista）、本地商家目录（Google Maps、Yelp、Kompass、ThomasNet）、活动票务与外卖平台。每行就是一个实体：一个商品、一条房源、一个职位、一家酒店或一家商家。
 
 - 源码：https://github.com/kaneliu120/dify-plugin-opendata-best
 - 服务：https://shop.opendata.best
@@ -32,4 +32,4 @@ OpenData Best 把公开网页数据源（实时清单见 https://ai.opendata.bes
 
 ## 数据政策
 
-OpenData Best 只提供网站上公开可访问的数据，在适用法律、robots.txt 指令和网站服务条款允许的范围内获取，不绕过访问控制、验证码或认证系统。详见 [Data Collection Compliance](https://kaneliu120.github.io/opendata-best-docs/compliance/) 与 [PRIVACY.md](../PRIVACY.md)。
+OpenData Shop 只提供网站上公开可访问的数据，在适用法律、robots.txt 指令和网站服务条款允许的范围内获取，不绕过访问控制、验证码或认证系统。详见 [Data Collection Compliance](https://kaneliu120.github.io/opendata-best-docs/compliance/) 与 [PRIVACY.md](../PRIVACY.md)。
